@@ -2,7 +2,12 @@
 
 ## Project
 
-### Next release: [0.0.5.3](https://github.com/users/davidpcaldwell/projects/25/views/1)
+- [Getting started](https://github.com/davidpcaldwell/slime/blob/main/README.md)
+- [Contributing to SLIME](https://github.com/davidpcaldwell/slime/blob/main/CONTRIBUTING.md)
+  and [contributor documentation](https://github.com/davidpcaldwell/slime/blob/main/contributor/README.md)
+- [Roadmap](Roadmap), [release milestones](https://github.com/davidpcaldwell/slime/milestones), and
+  [project board](https://github.com/users/davidpcaldwell/projects/25)
+- [Next release: 0.0.5.3](https://github.com/users/davidpcaldwell/projects/25/views/1)
 
 ### GraalJS
 
@@ -10,12 +15,11 @@
 
 [ScriptEngine](https://www.graalvm.org/latest/reference-manual/js/ScriptEngine/)
 
-### [Roadmap](Roadmap)
-
 ___
 
 **Note: this Wiki was imported from an earlier version and may contain out-of-date information; see the
-[README](https://github.com/davidpcaldwell/slime/blob/master/README.md) for the best current information. The below pages may still have relevant information but are not the best starting point.**
+[README](https://github.com/davidpcaldwell/slime/blob/main/README.md) and contributor documentation for the best current information.
+The below pages may still have relevant information but are not the best starting point.**
 
 #### [Threading](Threading)
 

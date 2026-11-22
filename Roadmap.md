@@ -2,7 +2,14 @@
 
 ## Upcoming releases
 
-[Milestones](https://github.com/davidpcaldwell/slime/milestones?direction=asc&sort=title&state=open)
+The [open milestones](https://github.com/davidpcaldwell/slime/milestones?direction=asc&sort=title&state=open)
+describe release themes and contain the currently scheduled issues. The
+[project board](https://github.com/users/davidpcaldwell/projects/25) provides release views and work
+status; the individual issues contain their scope and progress.
+
+For contributor setup and technical guidance, see
+[Contributing to SLIME](https://github.com/davidpcaldwell/slime/blob/main/CONTRIBUTING.md) and the
+[contributor documentation](https://github.com/davidpcaldwell/slime/blob/main/contributor/README.md).
 
 ## Engine Support
 
